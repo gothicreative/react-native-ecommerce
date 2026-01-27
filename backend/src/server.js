@@ -9,6 +9,8 @@ import { connectDB } from './config/db.js';
 
 import adminRoutes from './routes/admin.route.js';
 import userRoutes from './routes/user.route.js';
+import orderRoutes from './routes/order.route.js';
+
 
 
 
@@ -21,6 +23,7 @@ app.use(clerkMiddleware())
 
 app.get('/api/admin', adminRoutes)
 app.get('/api/user', userRoutes)
+app.get('/api/orders', orderRoutes)
 
 
 app.get('/api/health',(req,res)=>{
